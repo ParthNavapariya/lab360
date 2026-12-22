@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "sourceUrl": "https://www.deeplabs-pi.com/#labs-360",
+    "verifiedFrom": "Live four-family text supplied verbatim by Parth Navapariya from deeplabs-pi.com",
+    "lastVerified": "2026-12-22",
+    "contentPolicy": "Only verified live content is included. Unverified descriptions, statuses, and placeholder items from the dummy POC dataset are intentionally omitted.",
+    "pendingVerification": [
+      "Reconcile total offering count: this 4-family live summary lists 15 items (3 + 5 + 3 + 4), whereas indexed copy on deeplabs-pi.com mentions 'seventeen labs across four families'. Confirm the remaining lab(s) directly from the interactive #labs-360 section.",
+      "Add approved per-offering descriptions once confirmed from the live site or content owner.",
+      "Confirm product statuses (e.g., DeepScrum, DeepCloud, DeepWiki, DeepHealth, Physical AI, Trillium, Service 360, Integration Technology & Exchange) before adding the optional status field.",
+      "Confirm whether 'shortName', 'letter', 'color', and 'darkColor' presentation values match official Deeplabs brand guidelines."
+    ]
+  },
+  "families": [
+    {
+      "id": "deepschool",
+      "name": "DeepSchool",
+      "shortName": "DeepSchool",
+      "letter": "D",
+      "color": "#1F6BFF",
+      "darkColor": "#0F4BC4",
+      "intro": "Grows people and founders with purpose, through learning paths, public sessions and university partnerships.",
+      "offerings": [
+        { "id": "learning-paths", "name": "Learning paths" },
+        { "id": "public-sessions", "name": "Public sessions" },
+        { "id": "university-partnerships", "name": "University partnerships" }
+      ]
+    },
+    {
+      "id": "deeplabs-presents",
+      "name": "Deeplabs Presents",
+      "shortName": "Presents",
+      "letter": "P",
+      "color": "#12B3A3",
+      "darkColor": "#0B7F74",
+      "intro": "Builds products that create or replace a space: DeepScrum, DeepCloud, DeepWiki, DeepHealth and Physical AI.",
+      "offerings": [
+        {
+          "id": "deep-scrum",
+          "name": "DeepScrum",
+          "orbit": { "group": "Deeplabs Presents", "color": "#5BA0FF" }
+        },
+        {
+          "id": "deep-cloud",
+          "name": "DeepCloud",
+          "orbit": { "group": "Deeplabs Presents", "color": "#9B7BFF" }
+        },
+        {
+          "id": "deep-wiki",
+          "name": "DeepWiki",
+          "orbit": { "group": "Deeplabs Presents", "color": "#3BD6C0" }
+        },
+        {
+          "id": "deep-health",
+          "name": "DeepHealth",
+          "orbit": { "group": "Deeplabs Presents", "color": "#FF6B5E" }
+        },
+        {
+          "id": "physical-ai",
+          "name": "Physical AI",
+          "orbit": { "group": "Deeplabs Presents", "color": "#F4B04A" }
+        }
+      ]
+    },
+    {
+      "id": "fuelling-deeplabs",
+      "name": "Fuelling Deeplabs",
+      "shortName": "Fuelling",
+      "letter": "F",
+      "color": "#5B2EE0",
+      "darkColor": "#3D1BA6",
+      "intro": "Earns the revenue that keeps the mission independent: Trillium, Service 360, Integration Technology & Exchange.",
+      "offerings": [
+        {
+          "id": "trillium",
+          "name": "Trillium",
+          "orbit": { "group": "Fuelling Deeplabs", "color": "#5BA0FF" }
+        },
+        {
+          "id": "service-360",
+          "name": "Service 360",
+          "orbit": { "group": "Fuelling Deeplabs", "color": "#9B7BFF" }
+        },
+        {
+          "id": "integration-technology-exchange",
+          "name": "Integration Technology & Exchange",
+          "orbit": { "group": "Fuelling Deeplabs", "color": "#FF6B5E" }
+        }
+      ]
+    },
+    {
+      "id": "building-deeplabs",
+      "name": "Building Deeplabs",
+      "shortName": "Building",
+      "letter": "B",
+      "color": "#EE3124",
+      "darkColor": "#B11F15",
+      "intro": "Builds the capability to endure: the Lab Model, SOPs and SOWs, and GCC-level readiness.",
+      "offerings": [
+        { "id": "lab-model", "name": "the Lab Model" },
+        { "id": "sops", "name": "SOPs" },
+        { "id": "sows", "name": "SOWs" },
+        { "id": "gcc-readiness", "name": "GCC-level readiness" }
+      ]
+    }
+  ]
+}

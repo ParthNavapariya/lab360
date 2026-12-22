@@ -1,6 +1,6 @@
 # Lab360 Backend API (Django / Django REST Framework)
 
-Read-only Django + DRF backend serving structured, verified Lab360 data for the React/Vite **Lab360 Interactive Explorer** frontend.
+Minimal read-only Django + DRF backend serving verified Lab360 data for the React/Vite **Lab360 Interactive Explorer** frontend.
 
 ## Quick start
 
@@ -10,11 +10,9 @@ python3 -m pip install -r requirements.txt
 python3 manage.py runserver 127.0.0.1:5000
 ```
 
-Browsable DRF API endpoints:
-- `http://127.0.0.1:5000/health`
-- `http://127.0.0.1:5000/api/lab360/families`
-- `http://127.0.0.1:5000/api/lab360/products`
-- `http://127.0.0.1:5000/api/lab360/meta`
+Endpoints:
+- `GET http://127.0.0.1:5000/api/lab360/families`
+- `GET http://127.0.0.1:5000/api/lab360/products`
 
 ## Connect with frontend
 
@@ -29,21 +27,13 @@ npm run dev
 
 Frontend runs at `http://localhost:5173` / `http://127.0.0.1:5173`, both allowed by default via `CORS_ORIGINS`.
 
-## Run tests
+## Files
 
-```bash
-cd backend
-python3 manage.py test lab360_api -v 2
-```
-
-## Key files
-
-- `data/lab360_data.json` — single source of truth containing only verified live website text (no unverified descriptions, statuses, or placeholder offerings)
-- `config/settings.py` — Django, DRF, `django-cors-headers`, and env configuration
+- `data/lab360_data.json` — single source of truth (verified live Lab360 text only)
+- `config/settings.py` — Django, DRF, `django-cors-headers`, and env config
 - `config/urls.py` — root routing + JSON `404`/`500` handlers
-- `lab360_api/repository.py` — strict JSON schema validation & mtime-cached loader
-- `lab360_api/views.py` — DRF read-only API views
-- `lab360_api/urls.py` — URL routes (optional trailing slash, no redirect)
-- `lab360_api/exceptions.py` — consistent `{ "success": false, "message": "..." }` error handler
-- `lab360_api/tests.py` — automated DRF API & schema-validation tests
-- `API_DOCUMENTATION.md` — full data requirements assessment, live vs POC reconciliation, API contract, and integration notes
+- `config/wsgi.py` — WSGI deployment entrypoint
+- `lab360_api/repository.py` — JSON validation & mtime-cached loader
+- `lab360_api/views.py` — DRF read-only views
+- `lab360_api/urls.py` — URL routes
+- `API_DOCUMENTATION.md` — concise API contract, data reconciliation & integration guide

@@ -1,17 +1,15 @@
-"""Root URL configuration for the Lab360 Django API."""
-
 from django.http import JsonResponse
 from django.urls import include, path
 
 
-def handler404(request, exception=None):  # noqa: ARG001
+def handler404(request, exception=None):
     return JsonResponse(
         {"success": False, "message": "Endpoint not found."},
         status=404,
     )
 
 
-def handler500(request):  # noqa: ARG001
+def handler500(request):
     return JsonResponse(
         {
             "success": False,

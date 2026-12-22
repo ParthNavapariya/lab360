@@ -15,9 +15,8 @@ async function request(path, { signal } = {}) {
     if (isJson) {
       try {
         const body = await response.json();
-        message = body?.message || body?.error || message;
+        message = body?.message || body?.error || body?.detail || message;
       } catch {
-        // Keep the HTTP status message when error JSON is malformed.
       }
     }
     throw new Error(message);
@@ -43,15 +42,6 @@ function unwrap(payload) {
   throw new Error("Unexpected API response. Expected an array or { success: true, data: [] }.");
 }
 
-/*
- * Expected API responses:
- * GET /api/lab360/families
- * { "success": true, "data": [{ id, name, shortName, letter, color,
- *   darkColor, intro, offerings: [{ id, name, description? }] }] }
- *
- * GET /api/lab360/products
- * { "success": true, "data": [{ id, name, group?, status?, color?, description? }] }
- */
 export async function getFamilies({ signal } = {}) {
   const payload = await request("/api/lab360/families", { signal });
   return unwrap(payload);
@@ -61,5 +51,3 @@ export async function getProducts({ signal } = {}) {
   const payload = await request("/api/lab360/products", { signal });
   return unwrap(payload);
 }
-
-export { API_BASE_URL };

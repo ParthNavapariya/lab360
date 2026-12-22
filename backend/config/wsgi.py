@@ -1,5 +1,3 @@
-"""WSGI config for the Lab360 Django API."""
-
 import os
 
 from django.core.wsgi import get_wsgi_application

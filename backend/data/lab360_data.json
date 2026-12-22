@@ -1,16 +1,4 @@
 {
-  "meta": {
-    "sourceUrl": "https://www.deeplabs-pi.com/#labs-360",
-    "verifiedFrom": "Live four-family text supplied verbatim by Parth Navapariya from deeplabs-pi.com",
-    "lastVerified": "2026-12-22",
-    "contentPolicy": "Only verified live content is included. Unverified descriptions, statuses, and placeholder items from the dummy POC dataset are intentionally omitted.",
-    "pendingVerification": [
-      "Reconcile total offering count: this 4-family live summary lists 15 items (3 + 5 + 3 + 4), whereas indexed copy on deeplabs-pi.com mentions 'seventeen labs across four families'. Confirm the remaining lab(s) directly from the interactive #labs-360 section.",
-      "Add approved per-offering descriptions once confirmed from the live site or content owner.",
-      "Confirm product statuses (e.g., DeepScrum, DeepCloud, DeepWiki, DeepHealth, Physical AI, Trillium, Service 360, Integration Technology & Exchange) before adding the optional status field.",
-      "Confirm whether 'shortName', 'letter', 'color', and 'darkColor' presentation values match official Deeplabs brand guidelines."
-    ]
-  },
   "families": [
     {
       "id": "deepschool",
